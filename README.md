@@ -18,11 +18,14 @@ Este proyecto implementa un analizador léxico (lexer) para el lenguaje L, un su
 
 - El archivo lexer.l contiene las reglas léxicas del lenguaje L.
   Para generar el archivo fuente en C a partir de FLEX, se debe ejecutar el siguiente comando desde la carpeta del proyecto:
-   ```flex lexer.l
+   ```bash
+   flex lexer.l
 
 - Una vez generado el archivo lex.yy.c, se debe compilar utilizando el compilador GCC:
-   ```gcc lex.yy.c -o lexer
+   ```bash
+   gcc lex.yy.c -o lexer
 
 - Finalmente va a ejecutar el ejemplo basado en Rust con el comando:
-   ```.\lexer ejemplo.rs   
+   ```bash
+   .\lexer ejemplo.rs   
 
